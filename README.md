@@ -1,9 +1,8 @@
-# Coffee Shop
+# Coffee Shop (273372)
+# Coffee Shop ร้านกาแฟของ Natcha
 
-โปรเจกต์จัดการเมนูร้านกาแฟด้วย TypeScript (แบบปฏิบัติการบทที่ 2)
+author: ณัชชา กลิ่นหอม 67311840
 
-## วิธีรัน
+คำอธิบาย: แสดงเมนูกาแฟต่างๆ
 
-npm install
-npm run typecheck
-npm start
+how to start: npm install & npm run start
