@@ -1,0 +1,31 @@
+@baseUrl = http://localhost:8081/api
+
+### อ่านเมนูทั้งหมด ได้ 200
+GET {{baseUrl}}/coffees
+
+### อ่านเมนู id 1 ได้ 200
+GET {{baseUrl}}/coffees/1
+
+### สร้างเมนู ได้ 201
+POST {{baseUrl}}/coffees
+Content-Type: application/json
+
+{ "name": "ชาเขียวเย็น", "price": 50, "type": "iced" }
+
+### แก้บางฟิลด์ ได้ 200
+PATCH {{baseUrl}}/coffees/1
+Content-Type: application/json
+
+{ "available": false }
+
+### ลบเมนูที่เพิ่งสร้าง (id 6) ได้ 204
+DELETE {{baseUrl}}/coffees/6
+
+### ข้อมูลไม่ครบ ได้ 400
+POST {{baseUrl}}/coffees
+Content-Type: application/json
+
+{ "name": "ไม่มีราคา" }
+
+### เมนูที่ไม่มีอยู่ ได้ 404
+GET {{baseUrl}}/coffees/999
