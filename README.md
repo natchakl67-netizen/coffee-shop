@@ -1,10 +1,12 @@
-# Coffee Shop (273372) ร้านกาแฟของ นิวส์ ณัชชา
+# Coffee Shop (273372)
 
-## วิธีรัน
+# Coffee Shop ร้านกาแฟของ นิวส์ ณัชชา
 
-npm install
-npm run typecheck
-npm start
+author: ณัชชา กลิ่นหอม 67311840
+
+คำอธิบาย: แสดงเมนูกาแฟต่าง ๆ และมี API ร้านกาแฟด้วย Hono
+
+how to start: `npm install` & `npm run start`
 
 ## Server (Coffee Shop API)
 
@@ -18,4 +20,4 @@ npm run typecheck
 npm test
 ```
 
-ทดสอบด้วยมือ: เปิด docs/coffees.http ใน VS Code (ส่วนขยาย REST Client) แล้วกด Send Request
+ทดสอบด้วยมือ: เปิด `docs/coffees.http` ใน VS Code (ส่วนขยาย REST Client) แล้วกด Send Request
